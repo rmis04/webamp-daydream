@@ -189,7 +189,7 @@ function december_21() { if (document.getElementById) {
   boddie.style.overflow="hidden";
   boddie.style.backgroundColor="transparent";
   boddie.style.pointerEvents="none";
-  boddie.style.zIndex="0";
+  boddie.style.zIndex="99999";
   document.body.insertBefore(boddie, document.body.firstChild); 
   set_width();
   plow.style.position="absolute";
