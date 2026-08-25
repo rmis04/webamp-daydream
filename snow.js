@@ -1,7 +1,7 @@
 // <![CDATA[
 var speed=40; // lower number for faster
 var flakes=33; // number of flakes falling at a time
-var untidy=8; // how often do you want the flakes tidied up (high number is less often)
+var untidy=5; // how often do you want the flakes tidied up (high number is less often)
 var sizes=36; // maximum size of flakes in pixels
 var colour='#f7f7f7'; // colour of the snowflakes
 
@@ -216,7 +216,8 @@ function freeze_ice(whyp) {
   if (ie_version && ie_version<10) t.filter="glow(color="+colour+",strength=1)";
   else if (ie_version) t.boxShadow="0px 0px 2x 2px "+colour;
   else t.textShadow=colour+' 0px 0px 2px';
-  t.font=fs[starty]+"px sans-serif";
+  t.font=fs[starty]+'px "Arial Unicode MS", Arial, sans-serif';
+ f.style.fontVariantEmoji = "text";
   t.position="absolute";
   t.zIndex=1000+starty;
   t.top=yp[starty]+"px";
